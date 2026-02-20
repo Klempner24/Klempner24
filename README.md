@@ -1,6 +1,5 @@
 # klempner24 - Ihr 24/7-Notdienst
 
-# ![Klempner24 Sanitärnotdienst](https://klempner24.de/assets/images/Klempner24_Logo-380.avif)
 
 **klempner24** ist Ihr zuverlässiger Partner für alle Sanitär- und Heizungs-/Klimaprobleme im Ruhrgebiet und darüber hinaus. 
 
@@ -14,27 +13,27 @@ Unser lokales Team von Experten ist rasch zur Stelle, um sofortige Hilfe zu leis
 
 ## Unsere Leistungen
 
-### Haustechnik & Hausmeister
+### ⭐ Haustechnik & Hausmeister
 - **Haustechnik an Ihrer Seite**: Umfassende Betreuung für Ihr Zuhause.
 - **Hausmeisterservice**: Regelmäßige Wartung und schnelle Hilfe, wenn Sie sie brauchen.
 
-### Sanitärinstallation
+### ⭐ Sanitärinstallation
 - **Sichere Sanitärinstallation**: Professionelle Montage und Installation für Ihr Bad und Ihre Küche.
 - **Sanitärservice für alle Fälle**: Wir stehen Ihnen bei allen Sanitärfragen zur Seite.
 
-### Abflussreinigung
+### ⭐ Abflussreinigung
 - **Schnelle Abflussreinigung**: Effektive Lösungen für verstopfte Abflüsse.
 - **Stressfreie Abflussreinigung!**: Wir kümmern uns um schnelle und unkomplizierte Abhilfe.
 
-### Rohrbruch Notdienst
+### ⭐ Rohrbruch Notdienst
 - **Rohrbruch? Notdienst da!**: Sofortige Hilfe im Notfall.
 - **Rohrbruch? Wir helfen sofort!**: Lassen Sie uns das Problem schnell beheben.
 
-### Gebäudetrocknung
+### ⭐ Gebäudetrocknung
 - **Professionelle Gebäudetrocknung**: Effektive Lösungen zur Beseitigung von Feuchtigkeit.
 - **Experten für Trocknungstechnik**: Sichern Sie sich den besten Trockenservice.
 
-### Schnelle Lösungen
+### ⭐ Schnelle Lösungen
 - **Schnelle Trocknung verfügbar!**: Rasche Durchführung aller Trocknungsarbeiten.
 - **Schnelle Abflusslösungen!**: Effiziente und schnelle Hilfe bei Abflussproblemen.
 
